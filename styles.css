@@ -1,0 +1,70 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f7fa;
+  margin: 0;
+  color: #222;
+}
+header {
+  background: #4f8cff;
+  color: #fff;
+  padding: 1rem 0;
+  text-align: center;
+}
+main {
+  max-width: 600px;
+  margin: 2rem auto;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  padding: 2rem;
+}
+h2 {
+  margin-top: 0;
+}
+#courses {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.course-card {
+  background: #eaf1ff;
+  padding: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+  border: 1px solid #d0e2ff;
+}
+.course-card:hover {
+  box-shadow: 0 2px 8px rgba(79,140,255,0.15);
+  background: #d0e2ff;
+}
+button {
+  background: #4f8cff;
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 1rem;
+  font-size: 1rem;
+  transition: background 0.2s;
+}
+button:hover {
+  background: #2563eb;
+}
+.hidden {
+  display: none;
+}
+#completed-msg {
+  color: green;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+footer {
+  text-align: center;
+  padding: 1rem 0;
+  background: #eaf1ff;
+  color: #4f8cff;
+  margin-top: 2rem;
+  border-radius: 0 0 8px 8px;
+}
